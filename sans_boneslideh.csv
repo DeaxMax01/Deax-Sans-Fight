@@ -1,0 +1,13 @@
+0,CombatZoneResize,133,251,508,391,TLResume,,
+0,HeartTeleport,320,376,,,,,
+0,HeartMode,1,,,,,,
+0,TLPause,,,,,,,
+0,BoneVRepeat,128,366,20,0,120,12,76
+0,GasterBlaster,2,640,240,499,306,180,0.666,0.5
+0,BoneVRepeat,513,257,107,2,120,12,76
+3.2,GasterBlaster,2,640,240,499,306,180,0.666,0.5
+3.2,GasterBlaster,2,640,240,499,306,180,0.666,0.5
+3.2,GasterBlaster,1,640,240,499,306,180,0.666,0.5
+0,BoneStab,1,20,0.36666,0.3,,,,
+2,EndAttack,,,,,,,
+-Stop it.

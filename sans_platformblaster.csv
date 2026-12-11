@@ -1,0 +1,17 @@
+0,CombatZoneResizeInstant,0,0,625,375,,,
+0,HeartTeleport,320,376,,,,,
+0,HeartMode,0,,,,,,
+0,SET,Loop,200,,,,,,
+0,BoneH,0,400,630,3,12,0
+0,SUB,Loop,$Loop,1,,,,,
+0,RND,X,625,,,,,,
+0,BoneV,$X,-50,40,1,120,0
+0.1,JMPNZ,5,$Loop,,,,,,
+1.28,BlackScreen,1,,,,
+0.25,BlackScreen,0,,,,
+0,SET,Loop,120,,,,,,
+0,SUB,Loop,$Loop,1,,,,,
+0,RND,X,625,,,,,,
+0,BoneV,$X,-100,25,1,250,$R
+0.05,JMPNZ,13,$Loop,,,,,,
+1,EndAttack,,,,,,,,

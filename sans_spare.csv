@@ -1,0 +1,12 @@
+0,CombatZoneResize,241,226,406,391,TLResume,,,
+0,HeartTeleport,320,304,,,,,,
+0,HeartMode,0,,,,,,,
+0,TLPause,,,,,,,,
+0,SET,Loop,10,,,,,,
+0,SUB,Loop,$Loop,1,,,,,
+0,RND,R,2
+0,ADD,E,$R,1
+1,BoneH,5,-50,650,1,450,$E
+0.1,JMPNZ,6,$Loop,,,,,,
+1,EndAttack,,,,,,,,
+-Seriously, stop!
